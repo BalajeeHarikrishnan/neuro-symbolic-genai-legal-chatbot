@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What does IPC 302 state?",
+    "expected_sections": ["IPC_302"]
+  },
+  {
+    "question":  "Explain the difference between IPC 302 and IPC 304",
+    "expected_sections": ["IPC_302", "IPC_304"]
+  },
+  {
+    "question": "If someone steals a phone secretly, which IPC applies?",
+    "expected_sections": ["IPC_378"]
+  },
+  {
+    "question": "Cheating for property delivery falls under which IPC?",
+    "expected_sections": ["IPC_420"]
+  },
+  {
+    "question": "Rape comes under which IPC section?",
+    "expected_sections": ["IPC_376"]
+  }
+]

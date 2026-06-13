@@ -1,0 +1,9 @@
+networkx
+openai
+fastapi
+uvicorn
+streamlit
+pytest
+python-dotenv
+adatest
+transformers

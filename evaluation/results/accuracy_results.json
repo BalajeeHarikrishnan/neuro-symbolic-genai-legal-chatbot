@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "total_questions": 5,
+    "avg_precision": 0.0667,
+    "avg_recall": 0.2,
+    "avg_f1_score": 0.1,
+    "exact_match_accuracy": 0.0
+  },
+  "results": [
+    {
+      "question": "What does IPC 302 state?",
+      "expected": [
+        "IPC_302"
+      ],
+      "predicted": [
+        "IPC_18",
+        "IPC_47",
+        "IPC_41"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "question": "Explain the difference between IPC 302 and IPC 304",
+      "expected": [
+        "IPC_304",
+        "IPC_302"
+      ],
+      "predicted": [
+        "IPC_18",
+        "IPC_12",
+        "IPC_16"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "question": "If someone steals a phone secretly, which IPC applies?",
+      "expected": [
+        "IPC_378"
+      ],
+      "predicted": [
+        "IPC_50",
+        "IPC_8",
+        "IPC_47"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "question": "Cheating for property delivery falls under which IPC?",
+      "expected": [
+        "IPC_420"
+      ],
+      "predicted": [
+        "IPC_420",
+        "IPC_52",
+        "IPC_50"
+      ],
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "question": "Rape comes under which IPC section?",
+      "expected": [
+        "IPC_376"
+      ],
+      "predicted": [
+        "IPC_32",
+        "IPC_52",
+        "IPC_302"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "IPC_302": {
+    "title": "Punishment for Murder",
+    "description": "Whoever commits murder shall be punished with death or imprisonment for life."
+  },
+  "IPC_304": {
+    "title": "Culpable Homicide not amounting to Murder",
+    "description": "Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life or up to 10 years."
+  },
+  "IPC_378": {
+    "title": "Theft",
+    "description": "Whoever, intending to take dishonestly any movable property out of the possession of any person without consent, is said to commit theft."
+  },
+  "IPC_420": {
+    "title": "Cheating",
+    "description": "Whoever cheats and dishonestly induces delivery of property shall be punished with imprisonment up to 7 years."
+  },
+  "IPC_376": {
+    "title": "Rape",
+    "description": "A man is said to commit rape if he penetrates into a woman without consent, with punishment up to rigorous imprisonment of 7 years to life."
+  },
+  "IPC_1": {
+    "title": "Title and extent of operation of the Code",
+    "description": "This Act shall be called the Indian Penal Code and shall extend to the whole of India except the State of Jammu and Kashmir."
+  },
+  "IPC_2": {
+    "title": "Punishment of offences committed within India",
+    "description": "Every person shall be liable to punishment under this Code and not otherwise for every act or omission contrary to the provisions thereof of which he shall be guilty within India."
+  },
+  "IPC_3": {
+    "title": "Punishment of offences committed beyond, but which by law may be tried within, India",
+    "description": "Any person liable by any Indian law to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Code for any act committed beyond India in the same manner as if such act had been committed within India."
+  },
+  "IPC_4": {
+    "title": "Extension of Code to extra-territorial offences",
+    "description": "The provisions of this Code apply also to any offence committed by any citizen of India in any place without and beyond India, or on any ship or aircraft registered in India wherever it may be."
+  },
+  "IPC_5": { 
+    "title": "Certain laws not to be affected by this Act",
+    "description": "Nothing in this Act shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+  },
+  "IPC_6": {
+    "title": "Definition of offence",
+    "description": "Throughout this Code every definition of an offence, every penal provision, and every illustration of every such definition or penal provision shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions'."
+  },
+  "IPC_7": {
+    "title": "Sense of expression once explained",
+    "description": "Every expression which is explained in any part of this Code is used in every part of this Code in conformity with the explanation."
+  },
+  "IPC_8": {
+    "title": "Gender",
+    "description": "The pronoun 'he' and its derivatives are used of any person whether male or female."
+  },
+  "IPC_9": {
+    "title": "Number",
+    "description": "Unless the contrary appears from the context, words importing the singular number include the plural number and words importing the plural number include the singular number."
+  },
+  "IPC_10": {
+    "title": "Man, Woman",
+    "description": "The word 'man' denotes a male human being of any age; the word 'woman' denotes a female human being of any age."
+  },
+  "IPC_11": {
+    "title": "Person",
+    "description": "The word 'person' includes any company or association or body of persons, whether incorporated or not."
+  },
+  "IPC_12": {
+    "title": "Public",
+    "description": "The word 'public' includes any class of the public or any community."
+  },
+  "IPC_13": {
+    "title": "Queen",
+    "description": "The word 'Queen' now denotes 'Government' and shall mean the Central Government or the Government of a State, as the context may require."
+  },
+  "IPC_14": {
+    "title": "Servant of Government",
+    "description": "The words 'servant of Government' denote any officer or servant employed in the affairs of the Union or of a State."
+  },
+  "IPC_15": {
+    "title": "Definition of British India (Repealed)",
+    "description": "This section has been repealed as the reference to British India became obsolete post-independence."
+  },
+  "IPC_16": {
+    "title": "Definition of India",
+    "description": "The word 'India' means the territory of India excluding the State of Jammu and Kashmir."
+  },
+  "IPC_17": {
+    "title": "Government",
+    "description": "The word 'Government' denotes the Central Government or the Government of a State, as the context requires."
+  },
+  "IPC_18": {
+    "title": "India",
+    "description": "The word 'India' means the territory of India excluding the State of Jammu and Kashmir."
+  },
+  "IPC_19": {
+    "title": "Judge",
+    "description": "The word 'Judge' denotes not only every person who is officially designated as a Judge but also every person empowered by law to give in any legal proceeding civil or criminal a definitive judgment."
+  },
+  "IPC_20": {
+    "title": "Court of Justice",
+    "description": "The words 'Court of Justice' denote a Judge who is empowered by law to act judicially alone, or a body of Judges empowered to act judicially as a body."
+  },
+  "IPC_21": {
+    "title": "Public Servant",
+    "description": "The words 'public servant' denote a person falling under any of the descriptions given in this section, including every commissioned officer, judge, officer of a court, juryman, assessor, arbitrator, and every officer in the service or pay of the Government or remunerated by fees for performance of any public duty."
+  },
+  "IPC_22": {
+    "title": "Movable Property",
+    "description": "The words 'movable property' are intended to include corporeal property of every description, except land and things attached to the earth or permanently fastened to anything which is attached to the earth."
+  },
+  "IPC_23": {
+    "title": "Wrongful Gain and Wrongful Loss",
+    "description": "‘Wrongful gain’ is gain by unlawful means of property to which the person gaining is not legally entitled. ‘Wrongful loss’ is loss by unlawful means of property to which the person losing it is legally entitled."
+  },
+  "IPC_24": {
+    "title": "Dishonestly",
+    "description": "Whoever does anything with the intention of causing wrongful gain to one person or wrongful loss to another person is said to do that thing 'dishonestly'."
+  },
+  "IPC_25": {
+    "title": "Fraudulently",
+    "description": "A person is said to do a thing 'fraudulently' if he does that thing with intent to defraud but not otherwise."
+  },
+  "IPC_26": {
+    "title": "Reason to Believe",
+    "description": "A person is said to have 'reason to believe' a thing if he has sufficient cause to believe that thing but not otherwise."
+  },
+  "IPC_27": {
+    "title": "Property in Possession of Wife, Clerk or Servant",
+    "description": "When property is in the possession of a person's wife, clerk, or servant, such possession is deemed to be in that of the owner."
+  },
+  "IPC_28": {
+    "title": "Counterfeit",
+    "description": "A person is said to 'counterfeit' who causes one thing to resemble another thing intending by that resemblance to practise deception, or knowing it to be likely that deception will thereby be practised."
+  },
+  "IPC_29": {
+    "title": "Document",
+    "description": "The word 'document' denotes any matter expressed or described upon any substance by means of letters, figures, or marks, intended to be used as evidence of that matter."
+  },
+  "IPC_29A": {
+    "title": "Electronic Record",
+    "description": "The words 'electronic record' shall have the same meaning as assigned to them in the Information Technology Act, 2000."
+  },
+  "IPC_30": {
+    "title": "Valuable Security",
+    "description": "The words 'valuable security' denote a document which is, or purports to be, a document whereby any legal right is created, extended, transferred, restricted, extinguished or released, or whereby any person acknowledges that he lies under legal liability."
+  },
+  "IPC_31": {
+    "title": "A Will",
+    "description": "The words 'a will' denote any testamentary document."
+  },
+  "IPC_32": {
+    "title": "Act and Omission",
+    "description": "Words which refer to acts done extend also to illegal omissions."
+  },
+  "IPC_33": {
+    "title": "Act, Omission",
+    "description": "The word 'act' denotes as well a series of acts as a single act; the word 'omission' denotes as well a series of omissions as a single omission."
+  },
+  "IPC_34": {
+    "title": "Acts Done by Several Persons in Furtherance of Common Intention",
+    "description": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act as if it were done by him alone."
+  },
+  "IPC_35": {
+    "title": "When Such an Act is Criminal by Reason of Its Being Done with a Criminal Knowledge or Intention",
+    "description": "Whenever an act, which is criminal only by reason of its being done with a criminal knowledge or intention, is done by several persons, each of such persons who joins in the act with such knowledge or intention is liable for the act in the same manner as if it were done by him alone."
+  },
+  "IPC_36": {
+    "title": "Effect Caused Partly by Act and Partly by Omission",
+    "description": "Wherever the causing of a certain effect, or an attempt to cause that effect, by an act or by an omission is an offence, the causing of that effect partly by an act and partly by an omission is the same offence."
+  },
+  "IPC_37": {
+    "title": "Cooperation by Doing One of Several Acts Constituting an Offence",
+    "description": "When an offence is committed by means of several acts, whoever intentionally cooperates in the commission of that offence by doing any one of those acts, either singly or jointly with others, commits that offence."
+  },
+  "IPC_38": {
+    "title": "Persons Concerned in Criminal Act May Be Guilty of Different Offences",
+    "description": "Where several persons are engaged or concerned in the commission of a criminal act, they may be guilty of different offences by means of that act."
+  },
+  "IPC_39": {
+    "title": "Voluntarily",
+    "description": "A person is said to cause an effect voluntarily when he causes it by means whereby he intended to cause it or by means which he knew were likely to cause it."
+  },
+"IPC_40": {
+    "title": "Offence",
+    "description": "Except in the chapters and sections mentioned, the word 'offence' denotes a thing made punishable by this Code."
+  },
+  "IPC_41": {
+    "title": "Special Law",
+    "description": "A 'special law' is a law applicable to a particular subject."
+  },
+  "IPC_42": {
+    "title": "Local Law",
+    "description": "A 'local law' is a law applicable only to a particular part of India."
+  },
+  "IPC_43": {
+    "title": "Illegal, Legally Bound to Do",
+    "description": "The word 'illegal' is applicable to everything which is an offence or prohibited by law, or which furnishes ground for a civil action. A person is said to be 'legally bound to do' whatever it is illegal in him to omit."
+  },
+  "IPC_44": {
+    "title": "Injury",
+    "description": "The word 'injury' denotes any harm whatever illegally caused to any person, in body, mind, reputation, or property."
+  },
+  "IPC_45": {
+    "title": "Life",
+    "description": "The word 'life' denotes the life of a human being unless the contrary appears from the context."
+  },
+  "IPC_46": {
+    "title": "Death",
+    "description": "The word 'death' denotes the death of a human being unless the contrary appears from the context."
+  },
+  "IPC_47": {
+    "title": "Animal",
+    "description": "The word 'animal' denotes any living creature, other than a human being."
+  },
+  "IPC_48": {
+    "title": "Vessel",
+    "description": "The word 'vessel' denotes anything made for the conveyance by water of human beings or of property."
+  },
+  "IPC_49": {
+    "title": "Year, Month",
+    "description": "Wherever the word 'year' or the word 'month' is used, it is to be understood that the year or month is to be reckoned according to the British calendar."
+  },
+  "IPC_50": {
+    "title": "Section",
+    "description": "The word 'section' denotes one of those portions of this Code which are distinguished by prefixed numerals."
+  },
+  "IPC_51": {
+    "title": "Oath",
+    "description": "The word 'oath' includes a solemn affirmation substituted by law for an oath and any declaration required or authorized by law to be made before a public servant or to be used for the purpose of proof."
+  },
+  "IPC_52": {
+    "title": "Good Faith",
+    "description": "Nothing is said to be done or believed in good faith which is done or believed without due care and attention."
+  },
+  "IPC_52A": {
+    "title": "Harbour",
+    "description": "Except in Section 157, the word 'harbour' includes the supplying of shelter, food, drink, money, clothes, arms, ammunition, or means of conveyance, or the assisting by any means of a person to evade apprehension."
+  }
+}
